@@ -38,7 +38,7 @@ body {
 
 .card {
     background-color: var(--grey-800);
-    padding: 2.5rem;
+    padding: clamp(1.5rem, 5vw, 2.5rem);
     border-radius: 0.75rem;
     width: min(24rem, 100%);
     text-align: center;
